@@ -1,0 +1,15 @@
+JAK UŻYĆ TEJ PACZKI
+
+1. Pobierz repo z GitHuba: Code -> Download ZIP i rozpakuj.
+2. Rozpakuj TĘ paczkę do tego samego folderu, zatwierdź nadpisanie plików.
+3. Uruchom usun-lovable.bat (Windows) albo usun-lovable.sh (Mac/Linux).
+   Usuwa to: .lovable, AGENTS.md, src/lib/lovable-error-reporting.ts.
+4. W folderze projektu wpisz:  npm install   (albo: bun install)
+   To odświeży lockfile (bun.lock) bez pakietów Lovable.
+5. Sprawdź:  npm run dev   oraz   npm run build
+
+WYJAZDY: edytujesz plik src/data/wyjazdy.ts
+(3 wpisy to przykłady, z plakietką "Przykład").
+
+UWAGA: tej paczki nie dało się zbudować w moim środowisku (brak internetu),
+więc przed wrzuceniem na hosting uruchom npm run build.

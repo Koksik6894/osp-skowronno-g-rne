@@ -1,0 +1,4 @@
+[install]
+saveTextLockfile = true
+# Ochrona łańcucha dostaw: pomija wersje pakietów opublikowane mniej niż 24h temu.
+minimumReleaseAge = 86400
